@@ -1,0 +1,176 @@
+canonical_identifier: bkk:krp/KR6n0044/X/v1
+canonical_location: https://kanripo.org/bkk/KR6n0044/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 成唯識論集解
+  identifiers:
+    krp: KR6n0044
+    cbeta: X50n0821
+    cbeta_old_id: X50n0821
+    authorityid: CA0000455
+    json_key: X0821
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X50/X50n0821.xml
+    old_id: X50n0821
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0044_000-X.yaml, hash: 'sha256:82a7da935a96c11aec5e36a44d1205c0c133f514ece596b3e749ba9614d76fc7'}
+  - {seq: 1, filename: KR6n0044_001-X.yaml, hash: 'sha256:95bc5bb5f46cdf5a32734a3fd431d1fb8aead637ea422ef512e99508ae9365b3'}
+  - {seq: 2, filename: KR6n0044_002-X.yaml, hash: 'sha256:412fdd0965643cfc8f112d696451fc41aa5bc88c6c42609c7ba44c7775082c96'}
+  - {seq: 3, filename: KR6n0044_003-X.yaml, hash: 'sha256:d595c4cc72892355fa6e797e8bf78f2ba89c2ce177369f927744e96e60c3757c'}
+  - {seq: 4, filename: KR6n0044_004-X.yaml, hash: 'sha256:0c439e48a5c295518b072bd3f3b8a0ae0d094a292f3fac3daacdce60e3005c90'}
+  - {seq: 5, filename: KR6n0044_005-X.yaml, hash: 'sha256:e2661245dded291e817db3bd39f904afda214ef66e5870ed75083f05a4761998'}
+  - {seq: 6, filename: KR6n0044_006-X.yaml, hash: 'sha256:07cb9913b87a5be416ce971ed9937f7f9a69d38a87595bb83da93d2bf2eb5dba'}
+  - {seq: 7, filename: KR6n0044_007-X.yaml, hash: 'sha256:fcd137bc8403b858b5c7e0b0bd6b0f1651d5bd8a0bc7c6c9ad4d17aea6a5b458'}
+  - {seq: 8, filename: KR6n0044_008-X.yaml, hash: 'sha256:01d1d47ebc8925685bed97cf0194fc2ec1074e0fda004ce08bbaf64caa817971'}
+  - {seq: 9, filename: KR6n0044_009-X.yaml, hash: 'sha256:6fec242561e3af43f7d0d3ab50d3c0fac1452cb698a0e3c3e9aab9de22d55833'}
+  - {seq: 10, filename: KR6n0044_010-X.yaml, hash: 'sha256:073f7628ce2c628b38d0b0f803700626db800f0cdece84de4d1741863fed9e88'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6n0044_000-X.markers.yaml, hash: 'sha256:667778feb6aa47886f4ff7619e0fe39c8f21e909404fada50763453678f84e2f'}
+  - {seq: 1, role: markers, filename: assets/KR6n0044_001-X.markers.yaml, hash: 'sha256:74ecc4a45bcf1de5eaed7e35aed5dee6039da344f9a5b7a61f27f5b1c0d6b2dd'}
+  - {seq: 2, role: markers, filename: assets/KR6n0044_002-X.markers.yaml, hash: 'sha256:0cd868fd876ac2ba9d1647ba47cb7bf248f00ca34cd36aa5354c423e3061717e'}
+  - {seq: 3, role: markers, filename: assets/KR6n0044_003-X.markers.yaml, hash: 'sha256:ee4e6fcfe19595e9b9b690f77795e51bbe88e38154d05967e0bb08c22c6c0072'}
+  - {seq: 4, role: markers, filename: assets/KR6n0044_004-X.markers.yaml, hash: 'sha256:c83d125f19d3b5e81f614c8b90b44872c19a347be8fa0eac730008777e1b4d32'}
+  - {seq: 5, role: markers, filename: assets/KR6n0044_005-X.markers.yaml, hash: 'sha256:9bd2e01458da9ac9889ad79e8c0a67490be0637c8bb9aee06480803080066953'}
+  - {seq: 6, role: markers, filename: assets/KR6n0044_006-X.markers.yaml, hash: 'sha256:c2305795581721bb44375c8c741c5dd69d7c204a594e9e0a302211edfd43a484'}
+  - {seq: 7, role: markers, filename: assets/KR6n0044_007-X.markers.yaml, hash: 'sha256:ed0190d19b2db878a7a89f2fcdfd44d8ceda407fa7f47debbb50c9789165af88'}
+  - {seq: 8, role: markers, filename: assets/KR6n0044_008-X.markers.yaml, hash: 'sha256:74d3576a08c87af930f2c685aed3377aac62b1351a168c460b79d22f71a9e10c'}
+  - {seq: 9, role: markers, filename: assets/KR6n0044_009-X.markers.yaml, hash: 'sha256:7c7522196392e8224d2ba26056ab3ff9c76fd544d27155cefd409d976604aa41'}
+  - {seq: 10, role: markers, filename: assets/KR6n0044_010-X.markers.yaml, hash: 'sha256:3ba57992ef308b37f622098fea2d2b0511be441af07e668b8a556aa843502c26'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6n0044_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 821-A 成唯識論集解序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6n0044_X_000-mulu-2
+    span:
+    - front
+    - 989
+    - 989
+  label: No. 821-B 唯識集解自敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6n0044_X_000-mulu-3
+    span:
+    - front
+    - 2284
+    - 2284
+  label: 成唯識論集解
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0044_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 24157
+  label: 成唯識論卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0044_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 21799
+  label: 成唯識論卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6n0044_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 18821
+  label: 成唯識論卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0044_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 18014
+  label: 成唯識論卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0044_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 19574
+  label: 成唯識論卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6n0044_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 22622
+  label: 成唯識論卷六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0044_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 24538
+  label: 成唯識論卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0044_X_008-juan-start
+    span:
+    - body
+    - 0
+    - 23600
+  label: 成唯識論卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0044_X_009-juan-start
+    span:
+    - body
+    - 0
+    - 32732
+  label: 成唯識論卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0044_X_010-juan-start
+    span:
+    - body
+    - 0
+    - 16820
+  label: 成唯識論卷第十
+  type: juan
+  level: 1
+hash: sha256:d1c75376902a8fa6cd0e3368e33b0670fc9ea84e7d7d7f8dca32ef08e95ed0b3

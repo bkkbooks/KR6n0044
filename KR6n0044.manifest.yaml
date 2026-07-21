@@ -21,7 +21,7 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6n0044_000.yaml, hash: 'sha256:b78ad395953b1816189aec7373d5381b5fbdfe55378a1d5f399b190445de6f76'}
+  - {seq: 0, filename: KR6n0044_000.yaml, hash: 'sha256:2a18185d62b31acb1c6887db20ca8e4b387c8bd70f4b08ad70b8a91e20822869'}
   - {seq: 1, filename: KR6n0044_001.yaml, hash: 'sha256:3f45c416adf59600fa5aab7582afbd7d5967c87a74c2724187d414078b92d680'}
   - {seq: 2, filename: KR6n0044_002.yaml, hash: 'sha256:ddb7fb0aee4238d1c324c48345114b654e13ab63376a74d27b2095b45dfcfab1'}
   - {seq: 3, filename: KR6n0044_003.yaml, hash: 'sha256:fb0355847fbb229a34d08657328595e0f7dea5567a355a18eb6fec9ded2a3e23'}
@@ -33,7 +33,7 @@ assets:
   - {seq: 9, filename: KR6n0044_009.yaml, hash: 'sha256:8b8aac550a2c4d3c2f38b3cf1704cbfe97f233eb19f4d7fec5b6b750c604eaf6'}
   - {seq: 10, filename: KR6n0044_010.yaml, hash: 'sha256:ed604e8925976e78dfc9ec4206b56b99ab232c756caa47640c9f83e6a38aa1c3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6n0044_000.markers.yaml, hash: 'sha256:f96eaaa75cc5f9a3921733ff47317ae36b1b4b3e59950b19d684246e9ad3640b'}
+  - {seq: 0, role: markers, filename: assets/KR6n0044_000.markers.yaml, hash: 'sha256:fb412280fa2e605909e4a39c7222eb245e7ca8238f9eaa940e41cf1ae539c940'}
   - {seq: 1, role: markers, filename: assets/KR6n0044_001.markers.yaml, hash: 'sha256:870d1d10c9c2e47ee965f27fb9c203519c275e39dba65c5681e8733b6a929d38'}
   - {seq: 2, role: markers, filename: assets/KR6n0044_002.markers.yaml, hash: 'sha256:ddd655e2b09d923a98bc71838c8d4fd1623937b4aac3afb1ecaf9a7392b09ceb'}
   - {seq: 3, role: markers, filename: assets/KR6n0044_003.markers.yaml, hash: 'sha256:c6d20df6e86463df62afcf06c5ec4aebcd3a3ac4be82a64f658ea7a6f3464317'}
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6n0044_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 821-A 成唯識論集解序
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6n0044_X_000-mulu-2
     span:
-    - front
+    - body
     - 989
     - 989
   label: No. 821-B 唯識集解自敘
@@ -69,7 +69,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6n0044_X_000-mulu-3
     span:
-    - front
+    - body
     - 2284
     - 2284
   label: 成唯識論集解
@@ -175,7 +175,7 @@ table_of_contents:
   label: 成唯識論卷第十
   type: juan
   level: 1
-hash: sha256:04429b8694ac756d583946c3ad8b275ee3461c655ce55b88403c41d0a8bf48c3
+hash: sha256:f1bf80688d66b54eb0332465f21c132ac28e42183b290a63d11e0f9d54ac1264
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
